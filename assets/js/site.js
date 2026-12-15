@@ -42,14 +42,11 @@
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var nome = form.nome.value.trim();
-      var contato = form.contato.value.trim();
-      var atendimento = form.atendimento.value;
-      var pref = form.querySelector("input[name=preferencia]:checked");
+      var tipo = form.querySelector("input[name=atendimento]:checked");
+      var msg = form.mensagem.value.trim();
       var texto = "Olá, Alícia! Meu nome é " + nome + ".";
-      if (atendimento) texto += " Procuro: " + atendimento + ".";
-      if (contato) texto += " Meu contato: " + contato + ".";
-      if (pref) texto += " Prefiro ser contatado(a) por " + pref.value + ".";
-      texto += " Gostaria de mais informações sobre o atendimento.";
+      if (tipo) texto += " Procuro atendimento: " + tipo.value + ".";
+      texto += msg ? " " + msg : " Gostaria de mais informações sobre o atendimento.";
       window.open("https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto), "_blank", "noopener");
     });
   }

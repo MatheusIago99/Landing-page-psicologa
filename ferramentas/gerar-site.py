@@ -108,7 +108,7 @@ def header(current):
       </ul>
       <div class="nav-cta"><a class="btn btn-primary" href="{AGENDAR}" target="_blank" rel="noopener">{WA_SVG}Agendar atendimento</a></div>
     </nav>
-    <a class="btn btn-primary header-cta" href="{AGENDAR}" target="_blank" rel="noopener">Agendar atendimento</a>
+    <a class="btn btn-primary header-cta" href="{AGENDAR}" target="_blank" rel="noopener"><span class="lbl-short">Agendar atendimento</span><span class="lbl-mini">Agendar</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span></button>
   </div>
 </header>'''
@@ -219,14 +219,13 @@ def cta_band(title, text, primary_label, primary_msg, secondary=True):
 STEPS = '''<section class="section alt" id="primeiro-contato">
   <div class="wrap">
     <div class="section-head center">
-      <span class="eyebrow">Como funciona</span>
-      <h2>O primeiro passo é compreender o que você precisa.</h2>
+      <span class="eyebrow">Como começar</span>
+      <h2>O primeiro passo é só mandar uma mensagem.</h2>
     </div>
     <ol class="steps">
-      <li><h3>Entre em contato</h3><p>Envie uma mensagem pelo WhatsApp ou pelo formulário de contato.</p></li>
-      <li><h3>Conte brevemente o que procura</h3><p>Não é preciso compartilhar detalhes íntimos. Basta dizer se o atendimento é para você, para uma criança, um adolescente, seu casal ou sua família.</p></li>
-      <li><h3>Conversamos sobre as possibilidades</h3><p>Esclareço suas dúvidas, entendo a demanda de forma preliminar e vemos se o serviço procurado é adequado.</p></li>
-      <li><h3>Receba as informações</h3><p>Modalidade, disponibilidade, valores e demais condições são informados com transparência.</p></li>
+      <li><h3>Mande uma mensagem</h3><p>Pelo WhatsApp ou pelo formulário. Basta dizer para quem é o atendimento: você, uma criança, um adolescente, seu casal ou sua família. Não precisa contar detalhes.</p></li>
+      <li><h3>Conversamos sobre as possibilidades</h3><p>Tiro suas dúvidas e explico com transparência a modalidade, os horários disponíveis e os valores.</p></li>
+      <li><h3>Primeira sessão</h3><p>Se fizer sentido para você, agendamos o primeiro encontro, on-line ou presencial, conforme o serviço.</p></li>
     </ol>
   </div>
 </section>'''
@@ -238,30 +237,28 @@ def topics(items):
 
 # ---------------------------------------------------------------- Início
 FAQ = [
-    ("Quais são as modalidades de atendimento disponíveis?",
-     "Ofereço psicoterapia para crianças, adolescentes e adultos, psicoterapia de casal, orientação parental e familiar, além de acompanhamento terapêutico e aplicação de intervenções baseadas em ABA em contexto escolar ou domiciliar, conforme a necessidade e as condições de cada atendimento."),
-    ("Você atende crianças, adolescentes e adultos?",
-     "Sim. O atendimento é direcionado a crianças, adolescentes e adultos, de acordo com a demanda apresentada e a modalidade mais adequada."),
-    ("Como funciona a psicoterapia infantil?",
-     "A psicoterapia infantil utiliza recursos adequados à idade da criança para favorecer a expressão, a compreensão das emoções e o desenvolvimento de novas possibilidades de enfrentamento. Quando necessário, também envolve a participação dos responsáveis."),
-    ("Como funciona a orientação parental?",
-     "É um espaço para mães, pais e responsáveis compreenderem melhor as necessidades da criança ou do adolescente e refletirem sobre comunicação, manejo e estratégias de cuidado no cotidiano."),
-    ("Como funciona a psicoterapia de casal?",
-     "A psicoterapia de casal oferece um espaço de escuta e reflexão sobre a dinâmica da relação, a comunicação, os conflitos, os acordos e os impactos da convivência no contexto familiar. O trabalho é construído de acordo com a história e as necessidades de cada casal."),
-    ("A psicoterapia de casal é indicada apenas quando o casal deseja permanecer junto?",
-     "Não necessariamente. O atendimento pode ajudar o casal a compreender melhor sua dinâmica, tomar decisões com mais consciência, reorganizar a convivência ou lidar com mudanças na relação. A psicoterapia não determina um resultado específico nem substitui a decisão das pessoas envolvidas."),
-    ("Qual é a diferença entre psicoterapia, acompanhamento terapêutico e aplicação ABA?",
-     "A psicoterapia é um atendimento psicológico voltado à compreensão das experiências e ao cuidado emocional. O acompanhamento terapêutico oferece suporte em contextos cotidianos, como a escola, enquanto a aplicação ABA utiliza estratégias baseadas na Análise do Comportamento Aplicada, conforme objetivos e supervisão definidos."),
-    ("Você atende pessoas que suspeitam ser neurodivergentes?",
-     "Sim. O atendimento pode ajudar a compreender as experiências vividas, organizar dúvidas e discutir possibilidades de avaliação ou encaminhamento, sem substituir uma avaliação diagnóstica quando ela for necessária."),
+    ("Os atendimentos são on-line ou presenciais?",
+     "Os dois. O atendimento on-line acontece por videochamada. O presencial é em Recife, em domicílio ou na escola, conforme o serviço (como o acompanhamento terapêutico e a aplicação ABA). A modalidade de cada caso é combinada no primeiro contato."),
+    ("Quanto tempo dura cada sessão e com que frequência acontecem?",
+     "Na psicoterapia, os encontros costumam ser semanais, com duração em torno de 50 minutos. A frequência pode ser ajustada conforme a necessidade de cada pessoa e é combinada no início do acompanhamento."),
+    ("A partir de que idade você atende? Os pais participam?",
+     "Atendo crianças, adolescentes e adultos. No atendimento infantil, os responsáveis participam de conversas periódicas e, quando necessário, de orientação parental, sempre respeitando o espaço da criança ou do adolescente."),
+    ("Como funciona a psicoterapia de casal on-line?",
+     "As duas pessoas participam juntas da mesma videochamada, de preferência no mesmo ambiente, em um lugar reservado e sem interrupções. O trabalho considera a história e as necessidades de cada casal, sem definir quem está certo ou errado."),
+    ("O atendimento on-line é sigiloso?",
+     "Sim. Todo atendimento segue o sigilo profissional previsto no Código de Ética do Psicólogo. As sessões on-line são feitas por videochamada em plataforma segura, e o link é enviado antes de cada encontro. Recomendo estar em um local reservado e, se possível, usar fones de ouvido."),
+    ("Você atende pessoas com suspeita de TEA ou TDAH?",
+     "Sim. O atendimento ajuda a compreender as experiências vividas, organizar dúvidas e discutir caminhos de avaliação ou encaminhamento. Ele não substitui uma avaliação diagnóstica quando ela for necessária."),
     ("Você realiza avaliação psicológica ou neuropsicológica?",
-     "Não realizo avaliações psicológicas ou neuropsicológicas ainda, pois estou finalizando minha especialização, mas posso oferecer acompanhamento psicológico e indicar profissionais ou serviços adequados quando necessário."),
-    ("Os atendimentos são presenciais ou on-line?",
-     "Os atendimentos podem ser on-line ou presenciais em Recife, realizados em domicílio ou na escola, conforme o serviço e a disponibilidade. A modalidade de cada caso é combinada no primeiro contato."),
+     "Ainda não, pois estou finalizando minha especialização em Neuropsicologia. Quando a avaliação for necessária, indico profissionais ou serviços adequados."),
+    ("Qual é a diferença entre psicoterapia, acompanhamento terapêutico e aplicação ABA?",
+     "A psicoterapia é um atendimento psicológico voltado à compreensão das experiências e ao cuidado emocional. O acompanhamento terapêutico oferece suporte em contextos do dia a dia, como a escola, e a aplicação ABA utiliza estratégias baseadas na Análise do Comportamento Aplicada, com objetivos e supervisão definidos."),
     ("Qual é o valor da sessão?",
-     "Os valores variam conforme a modalidade, a duração e as condições do atendimento. As informações são fornecidas de maneira transparente no primeiro contato."),
-    ("Como funciona o primeiro contato?",
-     "Você pode enviar uma mensagem pelo WhatsApp ou pelo formulário, informando brevemente qual atendimento procura. A partir disso, conversamos sobre sua necessidade, disponibilidade, valores e próximos passos."),
+     "Os valores variam conforme a modalidade e a duração do atendimento e são informados com transparência no primeiro contato."),
+    ("Em quanto tempo você responde às mensagens?",
+     "Respondo em dias úteis, normalmente em até um dia. Mensagens recebidas à noite, nos fins de semana ou em feriados são respondidas no dia útil seguinte."),
+    ("Você faz atendimento de urgência?",
+     "Não. Este não é um serviço de urgência ou emergência. Em caso de crise, ligue 188 (CVV, 24 horas e gratuito) ou 192 (SAMU), ou procure a UPA ou o hospital mais próximo."),
 ]
 
 FAQ_LD = (
@@ -276,53 +273,55 @@ FAQ_LD = (
 PERSON_LD = f'''<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Psychologist","name":"Alícia Lemos","description":"{TITLE}. {CRP}.","telephone":"+55 81 99708-2433","email":"{EMAIL}","image":"{DOMAIN}/assets/img/compartilhar.jpg","address":{{"@type":"PostalAddress","addressLocality":"Recife","addressRegion":"PE","addressCountry":"BR"}},"areaServed":"Recife e atendimento on-line","sameAs":["https://instagram.com/{INSTA}","{LINKEDIN}"]}}</script>
 '''
 
-areas = [
+areas = [  # (endereço, ícone, título, texto, destaque)
+    ("neurodivergencias.html", "constelacao", "Neurodivergências: TEA e TDAH",
+     "Para crianças, adolescentes e adultos com suspeita, diagnóstico recente ou que buscam acompanhamento contínuo.", True),
     ("infancia-adolescencia-familia.html", "broto", "Infância, adolescência e família",
-     "Psicoterapia infantojuvenil, orientação parental e familiar, acompanhamento terapêutico e aplicação ABA."),
-    ("neurodivergencias.html", "constelacao", "Neurodivergências",
-     "Acolhimento para quem tem uma suspeita, recebeu um diagnóstico ou busca acompanhamento contínuo."),
+     "Psicoterapia infantojuvenil, orientação parental, acompanhamento terapêutico e aplicação ABA.", False),
     ("psicoterapia-adultos.html", "pessoa", "Psicoterapia para adultos",
-     "Um espaço para compreender sua história, suas emoções e construir novos caminhos."),
+     "Um espaço para compreender sua história, suas emoções e construir novos caminhos.", False),
     ("psicoterapia-casais.html", "casal", "Psicoterapia para casais",
-     "Escuta e reflexão sobre a dinâmica da relação, a comunicação e o contexto familiar."),
+     "Comunicação, conflitos e acordos da relação, considerando o contexto familiar.", False),
 ]
 area_cards = "".join(
-    f'''<a class="card service-link" href="{h}">{icon(i)}<h3>{t}</h3><p>{d}</p><span class="link-arrow">Saiba mais <span aria-hidden="true">→</span></span></a>'''
-    for h, i, t, d in areas
+    f'''<a class="card service-link{' featured' if dest else ''}" href="{h}">{icon(i)}{'<span class="tag">Meu foco de trabalho</span>' if dest else ''}<h3>{t}</h3><p>{d}</p><span class="link-arrow">Saiba mais <span aria-hidden="true">→</span></span></a>'''
+    for h, i, t, d, dest in areas
 )
 
 faq_html = "".join(
     f'<details><summary>{q}</summary><div class="answer"><p>{a}</p></div></details>' for q, a in FAQ
 )
 
-OPCOES = [
-    "Psicoterapia para adulto",
-    "Atendimento para criança ou adolescente",
-    "Orientação parental ou familiar",
-    "Psicoterapia de casal",
-    "Neurodivergências",
-    "Acompanhamento terapêutico ou ABA",
+OPCOES = [  # tipos de atendimento no formulário
+    "Criança ou adolescente",
+    "Adulto",
+    "Casal",
+    "Família / orientação parental",
+    "TEA ou TDAH",
     "Ainda não sei",
 ]
 
 index_body = f'''<section class="hero">
   <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Psicóloga Clínica · {CRP}</span>
-      <h1>Um espaço para compreender a si mesmo, desenvolver possibilidades e construir novos caminhos</h1>
-      <p class="lede">Sou Alícia Lemos, Psicóloga Clínica graduada pela Universidade Federal de Pernambuco, com pós-graduação em andamento em Neuropsicologia, Acompanhante Terapêutica e Aplicadora ABA (Análise do Comportamento Aplicada).</p>
-      <p class="hero-intro">Acredito em uma Psicologia que acolhe a singularidade de cada pessoa, respeita suas diferenças e considera o contexto em que ela vive. Atendo crianças, adolescentes, adultos, casais e famílias.</p>
+    <div class="hero-text">
+      <span class="eyebrow">Psicóloga · {CRP} · Recife</span>
+      <h1>Um espaço de escuta para você se reencontrar.</h1>
+      <p class="lede">Psicoterapia on-line e presencial em Recife para crianças, adolescentes, adultos e casais, com um olhar atento às neurodivergências, às emoções e ao seu jeito de funcionar.</p>
+      <ul class="hero-tags" aria-label="Destaques">
+        <li>TEA e TDAH</li>
+        <li>Crianças e adultos</li>
+        <li>On-line e em Recife</li>
+      </ul>
       <div class="btn-row">
-        <a class="btn btn-primary" href="#atendimentos">Conheça meus atendimentos</a>
-        <a class="btn btn-ghost" href="{wa("Olá, Alícia! Gostaria de agendar uma conversa.")}" target="_blank" rel="noopener">{WA_SVG}Agende uma conversa</a>
+        <a class="btn btn-primary" href="{AGENDAR}" target="_blank" rel="noopener">{WA_SVG}Agendar pelo WhatsApp</a>
+        <a class="btn btn-ghost" href="#atendimentos">Ver atendimentos</a>
       </div>
     </div>
     <div class="hero-photo">
       <picture>
-        <source media="(max-width: 820px)" srcset="assets/img/alicia-retrato-480.webp">
-        <img src="assets/img/alicia-retrato-720.webp" width="720" height="957" alt="Alícia Lemos, psicóloga, sorrindo sentada em uma poltrona" fetchpriority="high">
+        <source media="(max-width: 820px)" srcset="assets/img/alicia-caneca-480.webp">
+        <img src="assets/img/alicia-caneca-720.webp" width="720" height="960" alt="Alícia Lemos, psicóloga, sorrindo sentada no sofá com uma caneca nas mãos" fetchpriority="high">
       </picture>
-      <div class="hero-badge"><b>Alícia Lemos</b>Psicóloga Clínica · {CRP}</div>
     </div>
   </div>
 </section>
@@ -331,8 +330,8 @@ index_body = f'''<section class="hero">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Atendimentos</span>
-      <h2>Propostas de cuidado construídas de acordo com cada pessoa ou relação</h2>
-      <p class="lede">Escolha a área mais próxima do que você procura. Se ainda não souber, tudo bem: podemos conversar e entender juntos.</p>
+      <h2>Para quem é o meu trabalho</h2>
+      <p class="lede">Escolha a área mais próxima do que você procura. Se ainda não souber, tudo bem: conversamos e entendemos juntos.</p>
     </div>
     <div class="grid-4">{area_cards}</div>
   </div>
@@ -340,11 +339,15 @@ index_body = f'''<section class="hero">
 
 <section class="section">
   <div class="wrap about-teaser">
-    <img src="assets/img/alicia-retrato-480.webp" width="480" height="638" alt="Retrato de Alícia Lemos" loading="lazy">
+    <img src="assets/img/alicia-sorrindo-480.webp" width="480" height="640" alt="Alícia Lemos sorrindo, sentada no sofá com a mão no rosto" loading="lazy">
     <div>
       <span class="eyebrow">Sobre mim</span>
-      <h2>Uma Psicologia que acolhe a singularidade de cada pessoa</h2>
-      <p class="lede" style="margin-top:16px">Meu trabalho é voltado ao cuidado psicológico, ao desenvolvimento humano e à compreensão das experiências que atravessam nossas vidas, nossas relações e nossas formas de existir.</p>
+      <h2>Prazer, sou a Alícia.</h2>
+      <ul class="facts">
+        <li>{icon("capelo")}<div><b>Formação</b><span>Psicologia pela UFPE e pós-graduação em Neuropsicologia (em andamento). Acompanhante Terapêutica e Aplicadora ABA.</span></div></li>
+        <li>{icon("bussola")}<div><b>Abordagem</b><span>Humanizada e inclusiva, com influência fenomenológica e existencial.</span></div></li>
+        <li>{icon("familia")}<div><b>Quem atendo</b><span>Crianças, adolescentes, adultos, casais e famílias, neurodivergentes ou não.</span></div></li>
+      </ul>
       <a class="link-arrow" href="sobre-mim.html">Conheça minha trajetória <span aria-hidden="true">→</span></a>
     </div>
   </div>
@@ -366,8 +369,8 @@ index_body = f'''<section class="hero">
   <div class="wrap contact-grid">
     <div>
       <span class="eyebrow">Contato</span>
-      <h2>Vamos conversar sobre o atendimento mais adequado para você?</h2>
-      <p class="lede" style="margin-top:16px">Se você está buscando acompanhamento psicológico ou quer entender as possibilidades de atendimento para você, seu casal ou sua família, entre em contato. Será um prazer esclarecer suas dúvidas e explicar como funciona o processo.</p>
+      <h2>Vamos conversar?</h2>
+      <p class="lede" style="margin-top:16px">Mande uma mensagem para tirar dúvidas ou agendar. Não é preciso explicar tudo agora: só dizer para quem é o atendimento.</p>
       <ul class="channels">
         <li><a href="{AGENDAR}" target="_blank" rel="noopener">{icon("conversa")}<span><b>WhatsApp</b><small>(81) 99708-2433</small></span></a></li>
         <li><a href="mailto:{EMAIL}">{icon("email")}<span><b>E-mail</b><small>{EMAIL}</small></span></a></li>
@@ -377,38 +380,30 @@ index_body = f'''<section class="hero">
       </ul>
     </div>
     <div class="form-card">
-      <h3>Prefere deixar seus dados?</h3>
+      <h3>Prefere o formulário?</h3>
       <p>Preencha e o WhatsApp abre com a mensagem pronta. Nada é enviado nem guardado pelo site.</p>
       <form class="form" id="form-contato">
-        <div class="form-row">
-          <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
-          <div class="field"><label for="f-contato">E-mail ou telefone</label><input id="f-contato" name="contato" autocomplete="tel"></div>
-        </div>
-        <div class="field">
-          <label for="f-atendimento">Qual atendimento procura?</label>
-          <select id="f-atendimento" name="atendimento" required>
-            <option value="" disabled selected>Escolha uma opção</option>
-            {"".join(f"<option>{o}</option>" for o in OPCOES)}
-          </select>
-        </div>
+        <div class="field"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
         <fieldset class="field">
-          <legend>Como prefere ser contatado(a)?</legend>
+          <legend>Para quem é o atendimento?</legend>
           <div class="choices">
-            <label><input type="radio" name="preferencia" value="WhatsApp" checked> WhatsApp</label>
-            <label><input type="radio" name="preferencia" value="ligação"> Ligação</label>
-            <label><input type="radio" name="preferencia" value="e-mail"> E-mail</label>
+            {"".join(f'<label><input type="radio" name="atendimento" value="{o}"{" required" if n == 0 else ""}> {o}</label>' for n, o in enumerate(OPCOES))}
           </div>
         </fieldset>
-        <button class="btn btn-primary" type="submit">{WA_SVG}Enviar pelo WhatsApp</button>
-        <p class="form-note">Por segurança, não inclua informações de saúde, diagnósticos ou relatos pessoais. Isso pode ser conversado com calma depois. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+        <div class="field">
+          <label for="f-msg">Mensagem <span class="opt">(opcional)</span></label>
+          <textarea id="f-msg" name="mensagem" rows="3" maxlength="300" placeholder="Ex.: gostaria de saber os horários disponíveis"></textarea>
+        </div>
+        <p class="form-note">Por segurança, não escreva aqui informações de saúde, diagnósticos ou relatos pessoais. Isso pode ser conversado com calma depois. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+        <button class="btn btn-primary" type="submit">{WA_SVG}Continuar no WhatsApp</button>
       </form>
     </div>
   </div>
 </section>'''
 
 page("index.html",
-     "Alícia Lemos · Psicóloga Clínica em Recife | " + CRP,
-     "Psicoterapia para crianças, adolescentes, adultos e casais, orientação parental, neurodivergências, acompanhamento terapêutico e ABA. Atendimento em Recife e on-line.",
+     "Alícia Lemos · Psicóloga em Recife | TEA, TDAH e neurodivergências | " + CRP,
+     "Psicoterapia on-line e presencial em Recife para crianças, adolescentes, adultos e casais, com olhar atento às neurodivergências (TEA e TDAH). Orientação parental, acompanhamento terapêutico e ABA.",
      index_body, PERSON_LD + FAQ_LD)
 
 # ---------------------------------------------------------------- Infância, adolescência e família
@@ -488,9 +483,9 @@ neuro_cards = [
 neuro_body = f'''<section class="page-hero">
   <div class="wrap">
     <p class="crumbs"><a href="index.html">Início</a> · Neurodivergências</p>
-    <span class="eyebrow">Neurodivergências</span>
+    <span class="eyebrow">Neurodivergências · TEA e TDAH</span>
     <h1>Compreender as diferenças é ampliar as possibilidades de cuidado.</h1>
-    <p class="lede">Cada pessoa tem uma maneira própria de perceber, sentir, aprender, se comunicar e se relacionar com o mundo.</p>
+    <p class="lede">Cada pessoa tem uma maneira própria de perceber, sentir, aprender, se comunicar e se relacionar com o mundo. Acompanho crianças, adolescentes e adultos com Transtorno do Espectro Autista (TEA), Transtorno de Déficit de Atenção e Hiperatividade (TDAH) e outras neurodivergências.</p>
     <p class="lede">Quando surgem dúvidas sobre o desenvolvimento ou sobre a possibilidade de uma neurodivergência, informações confiáveis e um espaço de escuta ajudam a compreender melhor as próprias necessidades e os próximos passos.</p>
   </div>
 </section>
@@ -550,8 +545,8 @@ neuro_body = f'''<section class="page-hero">
 </section>'''
 
 page("neurodivergencias.html",
-     "Neurodivergências: acolhimento e acompanhamento psicológico | Alícia Lemos · Psicóloga em Recife",
-     "Acompanhamento psicológico de crianças, adolescentes e adultos neurodivergentes e de quem tem uma suspeita ou recebeu um diagnóstico. Atendimento em Recife e on-line.",
+     "TEA, TDAH e neurodivergências: acompanhamento psicológico | Alícia Lemos · Psicóloga em Recife",
+     "Acompanhamento psicológico de crianças, adolescentes e adultos com TEA, TDAH e outras neurodivergências, e de quem tem uma suspeita ou recebeu um diagnóstico. On-line e em Recife.",
      neuro_body)
 
 # ---------------------------------------------------------------- Adultos
@@ -685,13 +680,13 @@ sobre_body = f'''<section class="page-hero">
   <div class="wrap about-grid">
     <div class="about-photo">
       <picture>
-        <source media="(max-width: 820px)" srcset="assets/img/alicia-consultorio-768.webp">
-        <img src="assets/img/alicia-consultorio-1200.webp" width="1200" height="800" alt="Alícia Lemos sentada à mesa, com a placa Psicóloga Clínica, CRP 02/34070, sobre a mesa">
+        <source media="(max-width: 820px)" srcset="assets/img/alicia-janela-480.webp">
+        <img src="assets/img/alicia-janela-720.webp" width="720" height="960" alt="Alícia Lemos em pé, apoiada na janela, sorrindo" loading="lazy">
       </picture>
     </div>
     <div class="prose">
       <p>Sou Alícia Lemos, Psicóloga Clínica formada pela Universidade Federal de Pernambuco, com pós-graduação em andamento em Neuropsicologia. Sou também Acompanhante Terapêutica e Aplicadora ABA.</p>
-      <p>Minha trajetória reúne experiências ligadas ao desenvolvimento humano, à educação socioemocional e ao acompanhamento de crianças e adolescentes, incluindo o trabalho com pessoas neurodivergentes.</p>
+      <p>Minha trajetória reúne experiências ligadas ao desenvolvimento humano, à educação socioemocional e ao acompanhamento de crianças e adolescentes, incluindo o trabalho com pessoas neurodivergentes, como crianças e adultos com TEA e TDAH.</p>
       <p>Parto do reconhecimento de que cada pessoa tem uma história, um contexto e necessidades próprias. Por isso, procuro compreender não apenas o que alguém apresenta como dificuldade, mas também suas relações, seus recursos, suas experiências e as condições em que vive.</p>
       <p>Na clínica, busco construir um espaço de escuta, acolhimento e reflexão, respeitando a singularidade de cada pessoa, casal, família e processo.</p>
     </div>
@@ -732,7 +727,7 @@ priv_body = f'''<section class="page-hero">
 
     <h2>Quais dados este site coleta</h2>
     <p>Este site não tem cadastro, não usa cookies de rastreamento nem ferramentas de publicidade, e não guarda os dados digitados no formulário.</p>
-    <p>Ao usar o formulário de contato, as informações que você preencher (nome, contato, tipo de atendimento procurado e preferência de contato) são usadas apenas para montar uma mensagem que abre no seu WhatsApp. Ela só é enviada se você confirmar o envio no aplicativo.</p>
+    <p>Ao usar o formulário de contato, as informações que você preencher (nome, para quem é o atendimento e a mensagem opcional) são usadas apenas para montar uma mensagem que abre no seu WhatsApp. Ela só é enviada se você confirmar o envio no aplicativo.</p>
 
     <h2>Para que os dados são usados</h2>
     <p>Os dados recebidos por WhatsApp, e-mail ou Instagram são usados exclusivamente para responder ao seu contato, esclarecer dúvidas e combinar um possível atendimento. Não são vendidos nem compartilhados com terceiros, salvo por obrigação legal.</p>
@@ -750,7 +745,7 @@ priv_body = f'''<section class="page-hero">
     <p>Você pode pedir a qualquer momento acesso, correção ou exclusão dos seus dados de contato, e informações sobre o uso deles, pelo e-mail <a href="mailto:{EMAIL}">{EMAIL}</a>. Os registros de atendimento psicológico seguem os prazos de guarda definidos pelo Conselho Federal de Psicologia.</p>
 
     <h2>Atualizações</h2>
-    <p>Esta política pode ser atualizada para refletir mudanças no site. Última atualização: outubro de 2026.</p>
+    <p>Esta política pode ser atualizada para refletir mudanças no site. Última atualização: dezembro de 2026.</p>
   </div>
 </section>'''
 
